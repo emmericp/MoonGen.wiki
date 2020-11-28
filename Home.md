@@ -5,3 +5,10 @@ MoonGen utilizes features of (Intel) NICs that allow to measure latencies with s
 
 
 MoonGen is being developed by the TU München ([Chair for Network Architectures and Services](http://www.net.in.tum.de/en/homepage/)) as part of the [MEMPHIS Project](http://www.net.in.tum.de/en/projekte/dfg-memphis/).
+
+## Support / more resources
+
+- On Lua:
+  - [Lua mailing list](http://www.lua.org/lua-l.html) - for questions about the Lua language itself
+  - [Lua documentation](http://www.lua.org/docs.html) - documentation on the Lua language, including the reference manual
+  - [Lua forum](https://luaforum.com) - a beginner friendly Lua community
