@@ -24,6 +24,7 @@ mkShell {
 
 ```console
 $ git clone --recursive https://github.com/emmericp/MoonGen/
+$ cd build
 $ nix-shell # after adding shell.nix from above
 $ cd libmoon
 $ bash build.sh --moongen
