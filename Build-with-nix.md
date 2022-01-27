@@ -21,3 +21,10 @@ mkShell {
   NIX_CFLAGS_COMPILE = "-Wno-error=maybe-uninitialized";
 }
 ```
+
+```console
+$ git clone --recursive https://github.com/emmericp/MoonGen/
+$ nix-shell # after adding shell.nix from above
+$ cd libmoon
+$ bash build.sh --moongen
+```
